@@ -1,0 +1,28 @@
+# Core numerical & data handling
+numpy
+pandas
+scipy
+
+# Visualization
+matplotlib
+seaborn
+
+# Machine Learning
+scikit-learn
+xgboost
+
+# Imbalanced data handling
+imbalanced-learn
+
+# Explainable AI
+shap
+lime
+
+# Model persistence
+joblib
+
+# Web application
+flask
+
+# Optional (safe to keep for future extension)
+tqdm
